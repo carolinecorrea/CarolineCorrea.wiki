@@ -1,11 +1,11 @@
 ## Sistema Acadêmico
 
 ## Cadastro
-- [Cadastro de Alunos]
-- [Cadastro de Disciplina]
-- [Cadastro de Turmas]
-- [Cadastro de Professores]
-- [Cadastro dos Responsáveis Acadêmicos]
+- [Cadastro de Alunos](Cadastro de Aluno)
+- [Cadastro de Disciplina](Cadastro de Disciplina)
+- [Cadastro de Turmas](Cadastro de Turmas)
+- [Cadastro de Professores](Cadastro de Professores)
+- [Cadastro dos Responsáveis Acadêmicos](Cadastro dos Responsáveis Acadêmicos)
 
 ### ACADÊMICO
 - [Enturmar o Aluno](Enturmar-o-Aluno)
